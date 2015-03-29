@@ -7,6 +7,7 @@
 6. If this does not work execute `sudo vim /etc/environment` and add your node path there
 
 For an easy access you can use Quick Lists:
+
 1. Open settings
 2. Navigate to Appearance & Behaviour/Quick Lists
 3. Click on the little plus sign on the right
