@@ -6,6 +6,7 @@
 6. Check your .yo-rc.json for editorCommand to match the one youre using
 7. You might need to adjust the node-path in the program line as well as in parameters
 8. If this does not work execute `sudo vim /etc/environment` and add your node path there
+9. Sometimes the $NODE_PATH is messed up in idea. You can circumvent that by setting an env variable in your desktop file.
 
 For an easy access you can use Quick Lists:
 
